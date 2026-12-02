@@ -1911,7 +1911,7 @@
       };
 
       // Модалка сайту / аватарки / експорту index.html
-      document.getElementById('btn-site-modal').onclick = () => {
+      if (document.getElementById('btn-site-modal')) document.getElementById('btn-site-modal').onclick = () => {
         document.getElementById('inp-cfg-updated').value = app.updatedAt || '';
         document.getElementById('site-modal').classList.add('is-open');
       };
