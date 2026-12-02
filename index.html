@@ -1900,7 +1900,7 @@
           toast('Помилка файлу: ' + err.message);
         }
       };
-      document.getElementById('file-kmz').onchange = (e) => {
+      if (document.getElementById('file-kmz')) document.getElementById('file-kmz').onchange = (e) => {
         handleFile(e.target.files?.[0]);
         e.target.value = '';
       };
